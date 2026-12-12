@@ -4,7 +4,6 @@ date: "2026-11-30T10:00:00+05:30"
 slug: "press-note-2026-wb-cyclone"
 categories: ["press-releases"]   # folder names under content/categories/
 tags: []
-image: "/media/2026/12/photo.jpg" # optional; used for cards and social previews
 summary: "Untimely rain and gusty winds triggered by Akvan cyclone in the Bay of Bengal has caused extensive damage to agriculture across South Bengal. AIKS demands that the West Bengal government enhance the announced compensation to fully cover the losses suffered by farmers and agricultural workers."
 ---
 # All India Kisan Sabha
