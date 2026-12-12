@@ -84,12 +84,12 @@ When the images outgrow GitHub Pages:
 
 ### Going live on kisansabha.org
 
-The test deployment is `https://vikasrawal.github.io/kisansabha/`. The site works from a sub-folder because every root-relative link is prefixed with the base URL's path at build time (`partial "url.html"` in templates, `partial "content.html"` for page content). Test builds are marked `noindex` and `robots.txt` blocks crawlers, so the copy doesn't compete with the real site in search results.
+The test deployment is `https://aikisansabha.github.io/kisansabha/`. The site works from a sub-folder because every root-relative link is prefixed with the base URL's path at build time (`partial "url.html"` in templates, `partial "content.html"` for page content). Test builds are marked `noindex` and `robots.txt` blocks crawlers, so the copy doesn't compete with the real site in search results.
 
 To switch over:
 
 1. **Custom domain:** in the repository settings under Pages, set the custom domain to `kisansabha.org`.
-2. **DNS:** point the domain at GitHub Pages: `A` records for `185.199.108.153`, `185.199.109.153`, `185.199.110.153` and `185.199.111.153`, and a `CNAME` for `www` to `vikasrawal.github.io`. A custom domain serves the site at the root, so the `/kisansabha/` prefix disappears automatically. Remove the old hosting records.
+2. **DNS:** point the domain at GitHub Pages: an `A` record for `@` to `185.199.108.153` (Bluehost allows only one `@` record; GitHub also offers `185.199.109.153`, `185.199.110.153` and `185.199.111.153` where multiple records are possible), and a `CNAME` for `www` to `aikisansabha.github.io`. A custom domain serves the site at the root, so the `/kisansabha/` prefix disappears automatically. Remove the old hosting records.
 3. **HTTPS:** tick "Enforce HTTPS" once the certificate has been issued.
 4. **Search engines:** the workflow builds with the Pages URL as base URL. Once that is `https://kisansabha.org/`, `noindex` disappears automatically.
 

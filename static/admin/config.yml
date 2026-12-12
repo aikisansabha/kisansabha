@@ -5,7 +5,7 @@
 
 backend:
   name: github
-  repo: vikasrawal/kisansabha
+  repo: aikisansabha/kisansabha
   branch: main
   auth_methods: [token]
 
