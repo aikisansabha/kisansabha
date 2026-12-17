@@ -21,7 +21,7 @@ Email: [kisansabha@gmail.com](mailto:kisansabha@gmail.com) | Website: [kisansabh
 
 The All India Kisan Sabha (AIKS) strongly condemns the Chhattisgarh BJP government for its brutal crackdown on Adivasi protestors who marched towards the State Legislative Assembly in Raipur on December 15, demanding the protection of their constitutional and democratic rights. The use of tear gas, water cannons and lathi-charge against the protestors is a reflection of the Vishnu Deo Sai-led BJP state government's utter insensitivity towards the legitimate grievances of Adivasi communities.
 
-![Adivasis storm the Chhattisgarh Vidhan Sabha](../../media/2026/12/cg-vidhan-sabha.jpg)
+![Adivasis storm the Chhattisgarh Vidhan Sabha](../../../media/2026/12/cg-vidhan-sabha.jpg)
 
 The anger among Adivasis in Chhattisgarh is the outcome of the sustained assault on their rights over Jal, Jangal and Jameen, the systematic plunder of natural resources by corporate interests, displacement, denial of forest rights and the continued violation of the PESA Act. The government has consistently ignored the demands raised by the Sarva Adivasi Samaj through memorandums and repeated representations.
 
