@@ -19,7 +19,7 @@ Ashok Dhawale\
 President
 --------------
 
-![Newly elected General Secretary of AIKS, Comrade Vijoo Krishnan greets the delegates participating in the 36th Conference](media/2022/12/GS-Vijoo-Krishnan.jpeg)
+![Newly elected General Secretary of AIKS, Comrade Vijoo Krishnan greets the delegates participating in the 36th Conference](/media/2026/12/GS-Vijoo-Krishnan.jpeg)
 
 Vijoo Krishnan\
 General Secretary
