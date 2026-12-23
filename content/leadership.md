@@ -11,7 +11,7 @@ layout: "static"
 
 <div class="people lead">
 
-![Ashok Dhawale](/media/2022/12/319319003_1221794348749962_875415607741322997_n.jpg)
+![Ashok Dhawale](/media/2026/12/p-ashok-dhawale.jpeg)
 **Ashok Dhawale**<br>President
 
 ![Vijoo Krishnan](/media/2026/12/gs-vijoo-krishnan.jpeg)
