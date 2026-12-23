@@ -5,7 +5,7 @@ lastmod: "2022-12-27T13:51:05+05:30"
 layout: "static"
 ---
 
-## Leadership elected at the 36th Conference
+## Leadership elected at the 36th Conference at Nalgonda, Telangana 
 
 ### Office Bearers
 
@@ -22,11 +22,44 @@ layout: "static"
 
 </div>
 
+### Vice Presidents
+
+<div class="people">
+
+![SK Preeja](/media/2026/12/vp-sk-preeja.jpeg)
+**SK Preeja**<br>Vice President
+
+![Hannan Mollah](/media/2026/12/vp-hannan-mollah.jpg)
+**Hannan Mollah**<br>Vice President
+
+![Amra Ram](/media/2026/12/vp-amra-ram.jpeg)
+**Amra Ram**<br>Vice President
+
+![Jitendra Chaudhary](/media/2026/12/vp-jitendra-chaudhary.jpeg)
+**Jitendra Chaudhary**<br>Vice President
+
+![Amal Haldar](/media/2022/12/Amal-Haldar.jpeg)
+**Amal Haldar**<br>Vice President
+
+![Inderjit Singh](/media/2022/12/Inderjit-Singh.jpg)
+**Inderjit Singh**<br>Vice President
+
+![EP Jayarajan](/media/2022/12/EP-Jayarajan.jpeg)
+**EP Jayarajan**<br>Vice President
+
+![Badal Saroj](/media/2026/12/vp-badal-saroj.jpeg)
+**Badal Saroj**<br>Vice President
+
+![M Vijayakumar](/media/2022/12/M-Vijaykumar.jpeg)
+**M Vijayakumar**<br>Vice President
+
+</div>
+
 ### Joint Secretaries
 
 <div class="people">
 
-![Badal Saroj](/media/2022/12/Badal-Saroj.jpeg)
+![Badal Saroj](/media/2026/Badal-Saroj.jpeg)
 **Badal Saroj**<br>Joint Secretary
 
 ![Ajit Nawale](/media/2022/12/Ajit-Nawale.jpeg)
@@ -52,38 +85,5 @@ layout: "static"
 
 ![T Sagar](/media/2022/12/T-Sagar.jpeg)
 **T Sagar**<br>Joint Secretary
-
-</div>
-
-### Vice Presidents
-
-<div class="people">
-
-![SK Preeja](/media/2022/12/SK-Preeja.jpg)
-**SK Preeja**<br>Vice President
-
-![Hannan Mollah](/media/2022/12/Hannan-Mollah.jpeg)
-**Hannan Mollah**<br>Vice President
-
-![Amra Ram](/media/2022/12/Amra-Ram.jpg)
-**Amra Ram**<br>Vice President
-
-![P Shanmugham](/media/2022/12/P-Shanmugam.jpeg)
-**P Shanmugham**<br>Vice President
-
-![Amal Haldar](/media/2022/12/Amal-Haldar.jpeg)
-**Amal Haldar**<br>Vice President
-
-![Inderjit Singh](/media/2022/12/Inderjit-Singh.jpg)
-**Inderjit Singh**<br>Vice President
-
-![EP Jayarajan](/media/2022/12/EP-Jayarajan.jpeg)
-**EP Jayarajan**<br>Vice President
-
-![Biplab Majumdar](/media/2022/12/Biplab-Majumdar.jpeg)
-**Biplab Majumdar**<br>Vice President
-
-![M Vijayakumar](/media/2022/12/M-Vijaykumar.jpeg)
-**M Vijayakumar**<br>Vice President
 
 </div>
