@@ -5,13 +5,11 @@ lastmod: "2022-12-27T13:51:05+05:30"
 layout: "static"
 ---
 
-![Comrade Pinarayi Vijayan's address to the public gathering on the concluding day of the Conference. December 16, 2022.](/media/2022/12/WhatsApp-Image-2022-12-26-at-4.23.08-PM-23.jpeg)
-
 ## Leadership elected at the 36th Conference
 
 ### Office Bearers
 
-<div class="people">
+<div class="people lead">
 
 ![Ashok Dhawale](/media/2022/12/319319003_1221794348749962_875415607741322997_n.jpg)
 **Ashok Dhawale**<br>President
