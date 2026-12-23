@@ -17,8 +17,8 @@ layout: "static"
 ![Vijoo Krishnan](/media/2026/12/gs-vijoo-krishnan.jpeg)
 **Vijoo Krishnan**<br>General Secretary
 
-![P Krishnaprasad](/media/2022/12/WhatsApp-Image-2022-12-26-at-4.23.08-PM-21.jpeg)
-**P Krishnaprasad**<br>Finance Secretary
+![Pushpendra Tyagi](/media/2026/12/fs-pushpendra-tyagi.jpeg)
+**Pushpendra Tyagi**<br>Finance Secretary
 
 </div>
 
