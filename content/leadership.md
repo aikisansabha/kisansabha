@@ -38,20 +38,29 @@ layout: "static"
 ![Jitendra Chaudhary](/media/2026/12/vp-jitendra-chaudhary.jpeg)
 **Jitendra Chaudhary**<br>Vice President
 
-![Amal Haldar](/media/2022/12/Amal-Haldar.jpeg)
+![Amal Haldar](/media/2026/12/vp-amal-halder.jpeg)
 **Amal Haldar**<br>Vice President
 
-![Inderjit Singh](/media/2022/12/Inderjit-Singh.jpg)
+![Inderjit Singh](/media/2026/12/vp-inderjit-singh.jpeg)
 **Inderjit Singh**<br>Vice President
 
-![EP Jayarajan](/media/2022/12/EP-Jayarajan.jpeg)
+![D Ravindran](/media/2026/12/vp-d-ravindran.jpeg)
+**D Ravindran**<br>Vice President
+
+![EP Jayarajan](/media/2026/12/vp-ep-jayarajan.jpeg)
 **EP Jayarajan**<br>Vice President
 
-![Badal Saroj](/media/2026/12/vp-badal-saroj.jpeg)
+![Badal Saroj](/media/2026/vp-badal-saroj.jpeg)
 **Badal Saroj**<br>Vice President
 
-![M Vijayakumar](/media/2022/12/M-Vijaykumar.jpeg)
+![M Vijayakumar](/media/2026/12/vp-m-vijayakumar.jpeg)
 **M Vijayakumar**<br>Vice President
+
+![Mukut Singh](/media/2026/12/vp-mukut-singh.jpeg)
+**Mukut Singh**<br>Vice President
+
+![Vinod Kumar](/media/2026/12/vp-vinod-kumar.jpeg)
+**Vinod Kumar**<br>Vice President
 
 </div>
 
