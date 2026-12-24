@@ -68,31 +68,40 @@ layout: "static"
 
 <div class="people">
 
-![Badal Saroj](/media/2026/Badal-Saroj.jpeg)
-**Badal Saroj**<br>Joint Secretary
+![P Krishnaprasad](/media/2026/12/js-p-krishnaprasad.jpeg)
+**P Krishnaprasad**<br>Joint Secretary
 
-![Ajit Nawale](/media/2022/12/Ajit-Nawale.jpeg)
+![Ajit Nawale](/media/2026/12/js-ajit-nawale.jpeg)
 **Ajit Nawale**<br>Joint Secretary
 
-![Valsan Panoli](/media/2022/12/Valsan-Panoli.jpeg)
+![Valsan Panoli](/media/2026/12/js-valsan-panoli.jpeg)
 **Valsan Panoli**<br>Joint Secretary
 
-![D Raveendran](/media/2022/12/D-Ravindran.jpeg)
-**D Raveendran**<br>Joint Secretary
+![Mariam Dhawale](/media/2026/12/js-mariam-dhawale.jpeg)
+**Mariam Dhawale**<br>Joint Secretary
 
-![Awadhesh Kumar](/media/2022/12/Awadesh-Kumar.jpeg)
+![Awadhesh Kumar](/media/2026/12/js-awadhesh-kumar.jpeg)
 **Awadhesh Kumar**<br>Joint Secretary
 
-![Mukut Singh](/media/2022/12/Mukut-Singh.jpeg)
-**Mukut Singh**<br>Joint Secretary
+![KN Balagopal](/media/2026/12/js-kn-balagopal.jpeg)
+**KN Balagopal**<br>Joint Secretary
 
-![Vinod Kumar](/media/2022/12/Vinod-Kumar.jpeg)
-**Vinod Kumar**<br>Joint Secretary
+![Paresh Pal](/media/2026/12/js-paresh-pal.jpeg)
+**Paresh Pal**<br>Joint Secretary
 
-![Pabitra Kar](/media/2022/12/Pabitra-Kar.jpeg)
-**Pabitra Kar**<br>Joint Secretary
+![Prabhakar Reddy](/media/2026/12/js-prabhakar-reddy.jpeg)
+**Prabhakar Reddy**<br>Joint Secretary
 
-![T Sagar](/media/2022/12/T-Sagar.jpeg)
+![T Sagar](/media/2026/12/js-teegala-sagar.jpeg)
 **T Sagar**<br>Joint Secretary
+
+![P Sudarashan](/media/2026/12/js-p-sudarashan.jpeg)
+**P Sudarshan**<br>Joint Secretary
+
+![Samy Natrajan](/media/2026/12/js-samy-natrajan.jpeg)
+**Samy Natrajan**<br>Joint Secretary
+
+![Ratan Das](/media/2026/12/js-ratan-das.jpeg)
+**Ratan Das**<br>Joint Secretary
 
 </div>
