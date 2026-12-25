@@ -45,6 +45,7 @@ content:
           values:
             - { name: "34th-conference", label: "34th Conference" }
             - { name: "35thconference", label: "35th Conference" }
+            - { name: "36thconference", label: "36th Conference" }
             - { name: "agriculture-in-the-news", label: "Agriculture in the News" }
             - { name: "aikc-meeting", label: "AIKC Meeting" }
             - { name: "aiks", label: "AIKS" }
