@@ -5,7 +5,7 @@ lastmod: "2022-12-27T13:51:05+05:30"
 layout: "static"
 ---
 
-## Leadership elected at the 36th Conference at Nalgonda, Telangana 
+## Leadership elected at the 36th Conference at Nalgonda, Telangana
 
 ### Office Bearers
 
@@ -50,7 +50,7 @@ layout: "static"
 ![EP Jayarajan](/media/2026/12/vp-ep-jayarajan.jpeg)
 **EP Jayarajan**<br>Vice President
 
-![Badal Saroj](/media/2026/vp-badal-saroj.jpeg)
+![Badal Saroj](/media/2026/12/vp-badal-saroj.jpeg)
 **Badal Saroj**<br>Vice President
 
 ![M Vijayakumar](/media/2026/12/vp-m-vijayakumar.jpeg)
