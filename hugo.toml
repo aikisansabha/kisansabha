@@ -78,8 +78,8 @@ summaryLength = 40
     url = "/agriculture-in-news/"
     weight = 2
   [[menus.footer]]
-    name = "35th Conference"
-    url = "/category/35thconference/"
+    name = "36th Conference"
+    url = "/category/36thconference/"
     weight = 3
 
   [[menus.sidebar]]
