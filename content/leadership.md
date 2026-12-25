@@ -2,7 +2,7 @@
 title: "Leadership"
 date: "2021-12-28T12:38:04+05:30"
 lastmod: "2026-12-25T13:51:05+05:30"
-category: ["36thconference"]
+categories: ["36thconference"]
 layout: "static"
 ---
 
