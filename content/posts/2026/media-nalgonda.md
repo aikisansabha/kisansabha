@@ -8,6 +8,8 @@ layout: "static"
 
 ## Photographs from the historic Nalgonda Conference
 
+![logo](/media/2026/12/logo36.png)
+
 ### Mass Rally and Public Meeting
 
 The massive procession and public meeting held on 15 November 2026 at Nalgonda made a significant impact across the state and it energised the ranks of the Leftvmovement and its supporters. Brinda Karat, Ashok Dhawale, Vijoo Krishnan, T. Sagar, P. Sudarshan Rao addressed the public meeting. The meeting was presided over by Julakanti Ranga Reddy, Chairperson of the Reception Committee. There was widevappreciation for the massive mobilisation, the colourful cultural programmes, the disciplined 10,000 strong Red Volunteer March. All this received extensive coverage in both mainstream as well as social media. The Reception Committee deserves praise for its efforts in organising the public meeting and the Conference; the decision to relocate the Conference to Nalgonda also proved to be a highly positive move.
@@ -41,34 +43,35 @@ AIKS General Secretary Comrade Vijoo Krishnan addresses the Public Meeting
 
 Altogether 873 delegates, members of the Central Kisan Committee (CKC), observers and fraternal delegates attended the Conference. About 20 fraternal delegates from AIAWU, CITU, AIDWA, SFI, DYFI, DSMM, AARM, Nation for Farmers, Foundation for Agrarian Studies, attended the Conference, emphasising the need for the broadest unity of class and mass organisations. SKM leaders also attended and greeted the inaugural session of the Conference. The 2025-26 membership on the basis of which this conference was held and the delegates elected in each state conference, was nearly 1 crore 59 lakh. It marked a 21.99 lakh increase over the last Conference membership.
 
+The Conference proceedings began enthusiastically on 16 November morning with the flag hoisting by AIKS President Dr Ashok Dhawale, followed by floral tributes at the Martyrs’ Column. AIKS Joint Secretary D. Ravindran placed the Condolence Resolution.  In his Presidential Address, Dr Ashok Dhawale dwelt upon the international and national political challenges that have to be faced by the AIKS and by the country. The enemies to be fought and defeated were Imperialism and Zionism at the international level, and the anti-people, pro-corporate, communal, manuwadi, authoritarian and neo-fascist BJP-RSS regime at the national level. Julakanti Ranga Reddy, Chairman of the Reception Committee welcomed the delegates.   
+
+The Conference deliberated at length on the Report presented by the General Secretary, Vijoo Krishnan. There were in all 64 speakers from 26 states who took part in the discussion on the Report. 
+
 <div class="people">
 
-![SK Preeja](/media/2026/12/vp-sk-preeja.jpeg)
-**SK Preeja**<br>Vice President
+![Tribute to Martyrs](/media/2026/12/conf-1.jpeg)
+Comrade Ashok Dhawale, followed by leadership and all delegates pay tributes to the Martyrs' Column
 
-![Hannan Mollah](/media/2026/12/vp-hannan-mollah.jpg)
-**Hannan Mollah**<br>Vice President
+![Delegate hall](/media/2026/12/conf-8.jpeg)
+Delegate Hall (Comrade V. S. Achuthanandan Hall)
 
-![Amra Ram](/media/2026/12/vp-amra-ram.jpeg)
-**Amra Ram**<br>Vice President
+![Dias](/media/2026/12/conf-3.jpeg)
+Dias (Comrade N. Sankaraiah Manch)
 
-![Jitendra Chaudhary](/media/2026/12/vp-jitendra-chaudhary.jpeg)
-**Jitendra Chaudhary**<br>Vice President
+![Passing of a Resolution](/media/2026/12/conf-2.jpeg)
+Delegates adopt a Resolution
 
-![Amal Haldar](/media/2026/12/vp-amal-halder.jpeg)
-**Amal Haldar**<br>Vice President
+![Songs](/media/2026/12/conf-5.jpeg)
+Delegates perform revolutionary songs
 
-![Inderjit Singh](/media/2026/12/vp-inderjit-singh.jpeg)
-**Inderjit Singh**<br>Vice President
+![Kerala contingent with the All India leadership](/media/2026/12/conf-4.jpeg)
+Kerala contingent with the All India leadership
 
-![D Ravindran](/media/2026/12/vp-d-ravindran.jpeg)
-**D Ravindran**<br>Vice President
+![Building fund](/media/2026/12/conf-6)
+Andhra Pradesh contingent hands over AIKS Central office building fund to leadership
 
-![EP Jayarajan](/media/2026/12/vp-ep-jayarajan.jpeg)
-**EP Jayarajan**<br>Vice President
+![Nav Telangana Play](/media/2026/12/conf-7.jpeg)
+Nav Telangana Play depicting the heroic Telangana Armed Struggle 
 
-![Badal Saroj](/media/2026/12/vp-badal-saroj.jpeg)
-**Badal Saroj**<br>Vice President
-
-![M Vijayakumar](/media/2026/12/vp-m-vijayakumar.jpeg)
-**M Vijayakumar**<br>Vice President
+![Office Bearers](/media/2026/12/all-obs.jpeg)
+Office Bearers elected at the Conference
