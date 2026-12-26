@@ -12,13 +12,18 @@ _National President, All India Kisan Sabha_
 
 Former AIKS President Comrade Amra Ram, Former AIKS General Secretary Comrade Hannan Mollah, AIKS  General Secretary Comrade Vijoo Krishnan, AIKS Finance Secretary Comrade P Krishnaprasad, Reception Committee Chairman Comrade J Rangareddy, Reception Committee General Secretary Comrade M Sudhakar Reddy, AIKS Telangana State President Comrade P Sudarshan Rao, AIKS Telangana State General Secretary Comrade T Sagar, all AIKS Central Office Bearers, CKC and AIKC Members, our esteemed fraternal delegates, our honoured guests, and my dear comrade delegates and friends,
 I extend warm revolutionary greetings to all of you who have assembled at Nalgonda for the 36th National Conference of the All India Kisan Sabha (AIKS). Our National Conference is being held in Telangana after 37 years; the last 26th National Conference was held at Khammam in April 1989. Nalgonda and Khammam were the epicentres of the historic Telangana Peasants’ Armed Struggle, which has completed 80 years this year. 
+
 The Telangana struggle, which was led by the Andhra Mahasabha, which in turn was affiliated to the AIKS, was an epic saga of armed resistance of the peasantry to landlordism and feudalism. It had to combat the Nizam of Hyderabad and his Razakars from 1946 to 1948, and then the Indian Army itself under the Government of India from 1948 to 1951. Without wielding State power, this valiant struggle succeeded in re-distributing over 10 lakh (1 million) acres of landlords’ land to landless, marginal and poor peasants in over 3,000 villages with a population of 30 lakh (3 million). 
+
 Of course, a huge price had to be paid – 4,000 peasant activists were killed, 10,000 were thrown into jail, 50,000 were beaten, tortured and terrorised, and thousands of women were molested and humiliated. The Telangana struggle, along with many such militant struggles across India, forms part of the glorious legacy of the AIKS. 
+
 We pay tribute to the memory of our legendary Kisan leaders of Telangana and Andhra – Comrades P Sundarayya, M Bavapunnaiah, C Rajeshwara Rao, Ravi Narayana Reddy, D Venkateswara Rao, Bhimireddy Narasimha Reddy, Makhdoom Mohiuddin, Mallu Venkata Narasimha Reddy, Mallu Swarajyam, the first legendary martyrs Doddi Komaraiah and Chakali Ailamma, other martyrs, leaders, activists, and fighting children, women and men.
+
 Our 36th Conference is being held at a time when the AIKS has completed 90 years of its illustrious journey. Our organisation was built through intense struggles and untold sacrifices over the last nine decades. We pay deep homage to the thousands of martyrs from all over the country, both before and after independence, who have made the supreme sacrifice of their lives to keep the red flag flying high. It is as a result of their sacrifice, and the untiring efforts of lakhs of our activists and thousands of our leaders, that the AIKS has today become the oldest, the largest, and the most powerful peasant organisation in India, with a membership of over 1 crore 58 lakh (15.8 million) farmers, spread across 459 districts in 27 states of our country.
+
 In this Presidential Address, we will briefly focus on the international and national political challenges that we have to face and combat in the years ahead.  The Agrarian Challenges will be dealt with in detail in the General Secretary’s Report. 
 
-##INTERNATIONAL CHALLENGES
+## INTERNATIONAL CHALLENGES
 
 ### Deepening Systemic Crisis of Capitalism and Imperialism
 The international situation during the last four years must be understood against the background of the deepening systemic crisis of capitalism. The crisis is not merely economic. It is also political, social, ecological and ideological. 
