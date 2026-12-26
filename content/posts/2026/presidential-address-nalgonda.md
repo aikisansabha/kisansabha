@@ -516,8 +516,14 @@ Let us make the decisions of this AIKS 36th National Conference at Nalgonda our 
 The fight for a sovereign, democratic, secular, federal and socialist India will continue—with greater resolve, sharper analysis, and by forging unity of the toiling millions. This fight will comprise massive peoples’ struggles against both economic exploitation and social oppression, and a concerted political-ideological mass campaign against imperialism, neoliberalism, neofascism, communalism, casteism and patriarchy, and positively in favour of our clear alternative – socialism!
 
 **Long Live the AIKS!**
+
 *Long Live Worker-Peasant Unity!*
+
 *Long Live Independence, Democracy, Secularism, Federalism!*
+
 *Long Live Socialism!*
+
 *Long Live Revolution!*
+
 *Inquilab Zindabad!*
+
