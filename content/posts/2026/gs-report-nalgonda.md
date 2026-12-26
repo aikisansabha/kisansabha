@@ -1,16 +1,16 @@
-> **All India Kisan Sabha**
->
-> **36<sup>th</sup> All India Conference**
->
-> **15-18 November, 2026**
->
-> **Nalgonda, Telangana**
->
-> **Draft General Secretary’s Report**
->
-> **Part I**
->
-> **Report on Political, Economic and Agrarian Scenario**
+---
+title: "General Secretary's Report"
+date: "2026-12-26T12:38:04+05:30"
+lastmod: "2026-12-26T13:51:05+05:30"
+categories: ["36thconference"]
+layout: "static"
+---
+
+# General Secretary’s Report
+
+## Part I
+
+**Report on Political, Economic and Agrarian Scenario**
 
 The 36<sup>th</sup> All India Conference of AIKS is being held nearly four years after the last Conference held at Thrissur, Kerala. The 34<sup>th</sup> Conference at Hisar had reviewed the 25 years of Neoliberal economic policies and its impact on agriculture as well as the peasantry. The 35<sup>th</sup> Conference held at Thrissur had made an assessment that there has been an even more aggressive pursuit of these policies aiming to maximise corporate profits. That trend continues with pronounced Neo-fascist tendencies - a divisive communal polarisation, increasing authoritarian attacks on democratic rights, the Constitution - while facilitating corporate plunder. The 35<sup>th</sup> Conference noted that struggles have been incessant and effective, reflecting in substantial increase in the membership; the challenge is to consolidate on the gains and advance for an alternative as depicted by the slogan for the Conference: ***Struggle, Consolidate and Advance for an Alternative***.
 
@@ -1376,9 +1376,9 @@ The last few years has witnessed cases of farm suicides due to pressure of Micro
 
 The last 4 years have witnessed continued attacks on the working people, the women, minorities, Dalits and Adivasis. But they have also witnessed resolute resistance and victorious struggles. A brief review of some of the struggles by the AIKS - independent as well as broad issue-based united struggles, and the status of the organisation have to be analysed; the following sections carry some details.
 
-> **Part II**
->
-> **On Peasant Movement, Struggles and Campaigns**
+## Part II
+
+**On Peasant Movement, Struggles and Campaigns**
 
 Since the Thrissur Conference in December 2022, the AIKS has led several major struggles defending peasants' livelihoods, land rights and remunerative prices. AIKS and its state units led several significant struggles addressing the agrarian crisis, remunerative prices, land rights, crop losses and the growing threat of corporate acquisition of agricultural land. These struggles combined large-scale mass mobilisations with sustained local campaigns, securing important victories while taking up the unresolved demands of peasants across different states.
 
@@ -1562,7 +1562,7 @@ The importance of united struggles is being understood, but independent struggle
 
 Since the historic 2020-21 Delhi Farmers’ Struggle, it has become a tradition to organise an annual tractor rally/vehicle rally/demonstration on the call of the SKM on Republic Day, 26<sup>th</sup> January. Every year on Republic Day, 26<sup>th</sup> January, farmers' tractor rallies, vehicle rallies, or demonstrations have been organised in various districts across the country. AIKS workers participated enthusiastically in good numbers and in many places AIKS was the main organiser.
 
-**Part III**
+## Part III
 
 **On Organisation**
 
@@ -1692,7 +1692,7 @@ Since the historic 2020-21 Delhi Farmers’ Struggle, it has become a tradition 
 
 > The last four years have witnessed struggles and consolidation organisationally, although much greater opportunities are before us. The tasks on organisation and movement that follow will guide us in the period till the next Conference.
 
-**Future Tasks Before the All India Kisan Sabha**
+## Future Tasks Before the All India Kisan Sabha
 
 1.  **On Movement**
 
