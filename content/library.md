@@ -45,6 +45,7 @@ Please note that a significant portion of our collection is yet to be digitised.
 - [XXXIII Conference (July 2013, Cuddalore, Tamil Nadu)](/category/xxxiii-conference/)
 - [XXXIV Conference (October 2017, Hisar, Haryana)](/category/34th-conference/)
 - [XXXV Conference (December 2022, Thrissur, Kerala)](/category/35thconference/)
+- [XXXVI Conference (November 2026, Nalgonda, Telangana)](/category/36thconference/)
 
 <figure>
 <img src="/media/2021/12/WhatsApp-Image-2021-12-07-at-3.31.50-PM-center-top-300x450.jpeg" alt="WhatsApp Image 2021 12 07 At 3.31.50 PM" />
