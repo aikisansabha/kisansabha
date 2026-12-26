@@ -6,7 +6,7 @@ categories: ["36thconference"]
 layout: "static"
 ---
 
-## Photographs from the historic Nalgonda Conference
+## Photographs: Historic Nalgonda Conference
 
 ![logo](/media/2026/12/logo36.png)
 
@@ -36,6 +36,9 @@ AIKS President Comrade Ashok Dhawale addresses the Public Meeting
 
 ![Vijoo Krishnan](/media/2026/12/nalgondarally-6.jpeg)
 AIKS General Secretary Comrade Vijoo Krishnan addresses the Public Meeting
+
+![Leadership](/media/2026/12/nalgondarally-8.jpeg)
+AIKS Leadership at the Public Meeting stage
 
 </div>
 
@@ -67,8 +70,11 @@ Delegates perform revolutionary songs
 ![Kerala contingent with the All India leadership](/media/2026/12/conf-4.jpeg)
 Kerala contingent with the All India leadership
 
-![Building fund](/media/2026/12/conf-6)
+![Building fund](/media/2026/12/conf-6.jpeg)
 Andhra Pradesh contingent hands over AIKS Central office building fund to leadership
+
+![Souvenir](/media/2026/12/conf-9.jpeg)
+Souvenir handed to AIAWU President Comrade Vijayaraghavan
 
 ![Nav Telangana Play](/media/2026/12/conf-7.jpeg)
 Nav Telangana Play depicting the heroic Telangana Armed Struggle 
