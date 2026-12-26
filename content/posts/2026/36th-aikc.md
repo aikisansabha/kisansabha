@@ -1,11 +1,11 @@
 ---
-title: "All India Kisan Council elected at the 36th Conference"
+title: "All India Kisan Council (AIKC) elected at the 36th Conference"
 date: "2026-12-26T12:38:04+05:30"
 lastmod: "2026-12-26T13:51:05+05:30"
 categories: ["36thconference"]
 layout: "static"
 ---
-# **36th ALL INDIA KISAN COUNCIL MEMBERS, 2026**
+# **36th ALL INDIA KISAN COUNCIL (AIKC) MEMBERS**
 
 
 | No. | State/Category     | AIKC Members                | Email                                |
