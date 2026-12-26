@@ -8,6 +8,8 @@ layout: "static"
 
 # General Secretary’s Report
 
+_Placed by Comrade Vijoo Krishnan_
+
 ## Part I
 
 **Report on Political, Economic and Agrarian Scenario**
@@ -855,19 +857,11 @@ Not only has the government not expanded the coverage of subsidised food distrib
 
 **Corporate Take-Over of Public Food Security Infrastructure**
 
-> ** **
-
 The recent exposé by *Newslaundry* on the emerging duopoly in the Food Corporation of India’s (FCI) “Hub and Spoke” silo scheme is a matter of grave concern. The investigation by *Newslaundry* demonstrates clearly as to how, with the connivance of the RSS-BJP-led Union government, Adani Agri Logistics Ltd and Leap India Food & Logistics Private Ltd “together bagged 110 out of 134 silo contracts worth more than Rs 16,500 crore”. It is estimated that of the total 60 lakh metric tonnes of grains, nearly 46.5 lakh metric tonnes will be kept in silos owned by these companies. All India Kisan Sabha strongly condemns the facilitation of corporate take-over of Public Food Security Infrastructure
-
->  
 
 The FCI procures grain at Minimum Support Price (MSP) from farmers and distributes it to approximately 81 crore people under the National Food Security Act. The Rs 20,000 crore silo modernisation program launched by FCI is meant to massively redesign and modernise India's grain supply chain; done purportedly for "ensuring efficient and sustainable storage and movement of food grains." Given the strategic significance of food security, the FCI had originally suggested including an "anti-monopoly" clause to prevent any single company from cornering all projects. The investigation hints that, at the behest of Adani, NITI Aayog and the Department of Economic Affairs (DEA) colluded in a crucial 2022 official meeting (May 13) of the Public Private Partnership Appraisal Committee (PPPAC) to eliminate this "anti-monopoly" clause. The logic was that market forces should prevail and state intervention would act as an asymmetry.
 
->  
-
 The report shows that after this decisive state intervention for the corporates, Adani “won every single contract in the second round of Phase 1” of the silo modernisation program. “By Phase 2, a duopoly had emerged. Adani and Leap dominated India’s largest modern grain storage programme.” The investigation has detailed the surreptitious process—through the active collusion of different government agencies and institutions—which resulted in this frightening market concentration, violating the letter and spirit of even the ‘liberal’ competition laws. For instance, the Union government developed certain terms and conditions that would favour companies with “deep balance sheets,” thereby getting rid of public sector companies, small companies, cooperatives, and so on.
-
->  
 
 It is a well-known fact that imperialism and conniving Indian big business groups are keen to unleash predatory accumulation in the Indian agrarian sector. The role played by Adani in pushing the three black laws formulated by the Modi government, and the heroic resistance offered by the peasantry, is fresh in the rural social psyche. Leap India, specialising in agricultural logistics and storage, is said to be backed by powerful foreign private equity funds (the UK-backed Neev Fund and the Danish SGD Fund). The AIKS is of the firm opinion that this state-backed market concentration in FCI silos is a clandestine move by the RSS-BJP government to corporatise Indian agriculture.
 
@@ -1330,7 +1324,7 @@ The new plan “envisages establishment of new multipurpose PACS or primary dair
 
 This project is capable of centralising microfinance and consolidating control over micro-network financial resources. Thus, it will bypass state governments in distributing central funds for sectors like dairy and fisheries. This can also potentially expand into areas like tribal welfare and several potential areas. There is a grave danger that RSS affiliated /controlled agencies will use this to expand and consolidate their organisation and thwart the emergence and the development of democratically functioning consortiums of producer, consumer and marketing cooperatives.
 
-**The NCDC (Amendment) Act: Modi-Shah's Trojan Horse **
+**The NCDC (Amendment) Act: Modi-Shah's Trojan Horse**
 
 The passing of the National Co-operative Development Corporation (Amendment) Act, 2026, by the RSS-BJP-controlled NDA government is a frontal attack on the federal principles of the Constitution, as well as a sinister game to destroy the well-functioning cooperatives of the working people. The haste with which the Union government passed the Bill in the Lok Sabha and the Rajya Sabha reveals the malicious intent of the Hindutva neo-fascist forces. The Bill, which amended the National Co-operative Development Corporation (NCDC) Act, 1962, was passed without any meaningful discussions in both Houses of Parliament. Moreover, there were no democratic consultations with state governments and representatives of 8 lakh cooperatives in the country. This undemocratic attitude is particularly worrying because cooperatives come under the State List, and around 30 crore people are part of the cooperative movement.
 
